@@ -93,4 +93,9 @@ make clean
 
 ## Contributors
 
-Developed as part of the CSE 231 Operating Systems course by Satyajeet Singh and Sumit Kumar. The original assignment implementation is subject to course restrictions on public distribution.
+Developed as part of the CSE 231 Operating Systems course.
+
+- [Satyajeet Singh](https://github.com/satyajeet-byte)
+- [Sumit Kumar](https://github.com/Sumit4022)
+
+The original assignment implementation is subject to course restrictions on public distribution.
