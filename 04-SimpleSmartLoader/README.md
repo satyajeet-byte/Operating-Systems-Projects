@@ -92,4 +92,9 @@ make clean
 
 ## Contributors
 
-Developed as part of the CSE 231 Operating Systems course by Satyajeet Singh and Sumit Kumar. The original assignment implementation is subject to course restrictions on public distribution.
+Developed as part of the CSE 231 Operating Systems course.
+
+- Satyajeet Singh
+- Sumit Kumar
+
+The original assignment implementation is subject to course restrictions on public distribution.
