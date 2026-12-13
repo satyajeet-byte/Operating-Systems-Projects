@@ -111,7 +111,8 @@ make clean
 
 Developed as part of the CSE 231 Operating Systems course.
 
-- Satyajeet Singh
-- Sumit Kumar
+- [Satyajeet Singh](https://github.com/satyajeet-byte)
+- [Sumit Kumar](https://github.com/Sumit4022)
 
 The original assignment implementation is subject to course restrictions on public distribution.
+
